@@ -1,4 +1,9 @@
+> [Original Commit History](https://github.com/ulsidae/dev_logs/commit/1ed25ae1f518ece835e7a2e9e8b85732c82402b2)
+
 # Java Algorithm Challenge: LeetCode Top Interview 150
+
+> It lasted all of one day.
+
 
 ## 🧪 About This Repository
 
